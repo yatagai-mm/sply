@@ -1,11 +1,12 @@
-# Header differences from binary little-endian PLY 1.0 (XYZ + RGBA)
+## SPLY (Streaming PLY)
 
-## Removed
+### Header differences from binary little-endian PLY 1.0 (XYZ + RGBA)
+#### Removed
 
 - Omit the optional input comments for the coordinate system and unit when these are fixed for the stream.
 - Omit `property uchar alpha` and its byte per vertex when every vertex is opaque (alpha 255), including empty point sets. Otherwise keep the alpha property and values.
 
-## Added
+#### Added
 
 Insert the following decimal fields as PLY comments before `element vertex`, in this order.
 
